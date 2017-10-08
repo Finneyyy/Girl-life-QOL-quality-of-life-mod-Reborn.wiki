@@ -18,4 +18,4 @@
 4. **Repair and/or replace core functions that are obviously not working** and **document these functions publicly**
 
 
-* **All credit goes to Boss-man toolkitxx!**
+* *All credit goes to Boss-man toolkitxx!*
